@@ -1,5 +1,50 @@
 [
   {
+    "id": "uliege-5cbae22618a61bbf0bfef33fab366eaba736d064ed6165c5fe3d9992d270eb60",
+    "title": "Devenir adulte : est-on vraiment libre de choisir sa vie ?",
+    "link": "https://www.fass.uliege.be/cms/c_12997669/fr/devenir-adulte-est-on-vraiment-libre-de-choisir-sa-vie",
+    "description": "Dans cet épisode du podcast de la Faculté des Sciences Sociales, explorez avec la sociologue Mona Claro et trois étudiants et étudiantes de la FaSS ce que pèsent le genre, la famille, le milieu social et la politique sur nos trajectoires.",
+    "image": "https://www.fsa.uliege.be/upload/docs/image/jpeg/2026-11/podcast_claro.jpg",
+    "content": "",
+    "published": "2026-12-01T03:01:43.183152+00:00"
+  },
+  {
+    "id": "uliege-1a3984f2e7bef1b6e60c7f321bad42e8491847914d1b3e2b01b57a1f26d83367",
+    "title": "Trois postes académiques ouverts",
+    "link": "https://www.fass.uliege.be/cms/c_12998944/fr/trois-postes-academiques-ouverts",
+    "description": "Postulez avant le 15/1 pour l'un des postes dans les domaines suivants : Dynamiques contemporaines en Afrique subsaharienne | Approches sociologiques des enjeux numériques | Sociologie de l'éducation : Travail, organisation et professions scolaires",
+    "image": "https://www.fsa.uliege.be/upload/docs/image/jpeg/2026-11/fass-jobs.jpg",
+    "content": "",
+    "published": "2026-12-01T03:01:42.891451+00:00"
+  },
+  {
+    "id": "uliege-d83c3b717d30c1e19091b1e656ecdedb37d52bd2413569211294edc33b725c23",
+    "title": "Politesse et solidarité entre gens ordinaires dans l'Égypte de l'Ancien Empire",
+    "link": "https://www.news.uliege.be/cms/c_20775524/fr/politesse-et-solidarite-entre-gens-ordinaires-dans-l-egypte-de-l-ancien-empire",
+    "description": "En étudiant les dialogues des travailleurs figurés dans les tombes de l’élite de l’Ancien Empire, une étude montre que la politesse n’était pas seulement une règle imposée, mais aussi un outil stratégique.",
+    "image": "https://www.news.uliege.be/cms/c_9435330/fr/upload/docs/image/jpeg/2026-11/politesse_et_solidarite_cc.obsomer.jpg",
+    "content": "",
+    "published": "2026-12-01T03:01:42.640686+00:00"
+  },
+  {
+    "id": "uliege-535ce15034ec901fb1c7947e485d26acaa815c9655aae35e3d343dc64b432080",
+    "title": "Arlette Baumans : « Nous ne sommes que des passeurs »",
+    "link": "https://www.news.uliege.be/cms/c_20775212/fr/arlette-baumans-nous-ne-sommes-que-des-passeurs",
+    "description": "Le 26 novembre 2026, l'Université de Liège a mis à l'honneur Arlette Baumans, architecte et urbaniste, lors d’une cérémonie placée sous le signe de la transmission et de l'attachement au territoire liégeois.",
+    "image": "https://www.news.uliege.be/cms/c_9435330/fr/upload/docs/image/jpeg/2026-11/2026-11-26_alumni_en_lumiere_uliege-c-ameulemans_00051.jpg",
+    "content": "",
+    "published": "2026-12-01T03:01:42.389753+00:00"
+  },
+  {
+    "id": "uliege-9f1c07a86fa69035b40c07b730d3eee3ed2b287c8676dd23b89f24ca272e2921",
+    "title": "LABO4 | Les jeux vidéo",
+    "link": "https://www.news.uliege.be/cms/c_20775603/fr/labo4-les-jeux-video",
+    "description": "De l'archive à Twitch, en passant par la création et la musique, venez découvrir comment les scientifiques de l'ULiège prennent le jeu vidéo au sérieux.",
+    "image": "https://www.news.uliege.be/cms/c_9435330/fr/upload/docs/image/jpeg/2026-11/labo4_jeux_video_news_.jpg",
+    "content": "",
+    "published": "2026-12-01T03:01:42.138881+00:00"
+  },
+  {
     "id": "uliege-f8d5216b639d50e8f2945d666fefdea0050e4207a68b9ecf4011f97514ad2386",
     "title": "L’Université de Liège et HEXANA s’associent pour explorer le potentiel des réacteurs modulaires avancés pour l’industrie belge",
     "link": "https://www.news.uliege.be/cms/c_20774518/fr/l-universite-de-liege-et-hexana-s-associent-pour-explorer-le-potentiel-des-reacteurs-modulaires-avances-pour-l-industrie-belge",
@@ -58,7 +103,7 @@
     "title": "La Fondation ULiège organise sa première Semaine du Don",
     "link": "https://www.news.uliege.be/cms/c_20754554/fr/la-fondation-uliege-organise-sa-premiere-semaine-du-don",
     "description": "Du 1er au 10 décembre 2026, soutenez la Fondation ULiège et venez à notre rencontre !",
-    "image": "https://www.news.uliege.be/cms/c_9435330/fr/upload/docs/image/png/2026-11/semaine-don-2026-news_ecran-179.jpg.png",
+    "image": "https://www.news.uliege.be/cms/c_9435330/fr/upload/docs/image/png/2026-11/sans_titre_2560_x_1280_px_5.png",
     "content": "",
     "published": "2026-11-25T14:53:54.474180+00:00"
   },
@@ -930,8 +975,8 @@
     "id": "https://www.news.uliege.be/cms/c_9435330/fr/cms/c_12305913/fr/se-reorienter-pourquoi-comment",
     "title": "Se réorienter – Pourquoi ? Comment ?",
     "link": "https://www.news.uliege.be/cms/c_12305913/fr/se-reorienter-pourquoi-comment",
-    "description": "Le certificat inter-universités en Médecine du Sport vise à former les médecins au diagnostic et à la prise en charge thérapeutique des sportif·ves et permettre le suivi médical du·de la sportif·ve en compétition et lors des stages préparatoires.",
-    "image": "https://www.fsa.uliege.be/upload/docs/image/jpeg/2026-09/2023-04-26_laboratoire-mouvement-humain-b52-uliegeg.meuli00006.jpg",
+    "description": "Et si les pansements du futur étaient biodégradables et antimicrobiens tout en participant à la régénération des tissus lésés, comme les plaies et brûlures ?",
+    "image": "https://www.news.uliege.be/cms/c_9435330/fr/upload/docs/image/png/2026-09/web-photo-cover_reparer-la-peau-ccentexbel.png",
     "content": "",
     "published": ""
   },
@@ -939,8 +984,8 @@
     "id": "https://www.news.uliege.be/cms/c_9435330/fr/cms/c_11679989/fr/mode-d-emploi-pour-un-bon-choix",
     "title": "Mode d'emploi pour un bon choix",
     "link": "https://www.news.uliege.be/cms/c_11679989/fr/mode-d-emploi-pour-un-bon-choix",
-    "description": "Le certificat inter-universités en Médecine du Sport vise à former les médecins au diagnostic et à la prise en charge thérapeutique des sportif·ves et permettre le suivi médical du·de la sportif·ve en compétition et lors des stages préparatoires.",
-    "image": "https://www.fsa.uliege.be/upload/docs/image/jpeg/2026-09/2023-04-26_laboratoire-mouvement-humain-b52-uliegeg.meuli00006.jpg",
+    "description": "Et si les pansements du futur étaient biodégradables et antimicrobiens tout en participant à la régénération des tissus lésés, comme les plaies et brûlures ?",
+    "image": "https://www.news.uliege.be/cms/c_9435330/fr/upload/docs/image/png/2026-09/web-photo-cover_reparer-la-peau-ccentexbel.png",
     "content": "",
     "published": ""
   },
