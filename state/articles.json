@@ -1,10 +1,64 @@
 [
   {
+    "id": "uliege-0d4ffdd804517369972414c1ea31eec0b97ffc1bded49c79cd21c3551e2059c0",
+    "title": "Joëlle De Weerdt, lauréate d’un Prix L'Oréal-UNESCO For Women in Science",
+    "link": "https://www.sciences.uliege.be/cms/c_13765406/fr/joelle-de-weerdt-laureate-d-un-prix-l-oreal-unesco-for-women-in-science",
+    "description": "Ce Prix récompense son projet de recherche FITWHALE, visant à mieux comprendre la santé des baleines à bosse.",
+    "image": "https://www.sciences.uliege.be/upload/docs/image/jpeg/2026-12/lorealunesco_joelle_deweerdt.jpg",
+    "content": "",
+    "published": "2026-12-09T18:21:39.513076+00:00"
+  },
+  {
+    "id": "uliege-e2f9c8e7df1d05edfc2c85b869b4a7ea386fcf6c68dda6287185c948261a3a78",
+    "title": "Des étudiants en architecture récompensés pour leurs projets de fin d'études lors de la 36e édition du Prix Eurégional d'Architecture (EAP)",
+    "link": "https://www.archi.uliege.be/cms/c_13765248/fr/des-etudiants-en-architecture-recompenses-pour-leurs-projets-de-fin-d-etudes-lors-de-la-36e-edition-du-prix-euregional-d-architecture-eap",
+    "description": "Des étudiants en archi de l'ULiège récompensés pour leurs projets de fin d'études lors de la 36e édition du Prix Eurégional d'Architecture (EAP)",
+    "image": "https://www.sciences.uliege.be/upload/docs/image/png/2026-12/etudiants_archi_prixeap.png",
+    "content": "",
+    "published": "2026-12-09T18:21:39.262007+00:00"
+  },
+  {
+    "id": "uliege-d4e936914b33e7e61152932457d8431ffd460b787356fb4b3a7690878fecc5cd",
+    "title": "Aviculture au Bénin : faire émerger et promouvoir des pratiques d’élevage plus saines, accessibles et durables",
+    "link": "https://ucoopia.org/faire-un-don/fosac2/",
+    "description": "L'ONG Ucoopia fait appel à la solidarité de la communauté universitaire. L' appel aux dons vise à faire émerger et promouvoir des pratiques d’élevage de volailles plus saines, accessibles et durables.",
+    "image": "https://www.news.uliege.be/cms/c_9435330/fr/upload/docs/image/png/2026-12/1280-720-fosac-2-aviculture.png",
+    "content": "",
+    "published": "2026-12-09T18:21:39.010777+00:00"
+  },
+  {
+    "id": "uliege-9566d1e07f31564f42cffd76668042aa20e00238fed2b7a7aab07f364503cfc3",
+    "title": "Quand le cerveau fait le vide : une étude internationale révèle les mécanismes cérébraux de l’absence de pensées",
+    "link": "https://www.giga.uliege.be/cms/c_13765525/fr/quand-le-cerveau-fait-le-vide-une-etude-internationale-revele-les-mecanismes-cerebraux-de-l-absence-de-pensees",
+    "description": "Des résultats qui contribuent à mieux comprendre les mécanismes de la conscience et la manière dont notre cerveau produit, maintient ou interrompt le cours de nos pensées.",
+    "image": "https://www.sciences.uliege.be/upload/docs/image/jpeg/2026-12/mind_blanking_shutterstock.jpg",
+    "content": "",
+    "published": "2026-12-09T18:21:38.759664+00:00"
+  },
+  {
+    "id": "uliege-e066ff5ff1be0f450f52f365b07cb3ee0e7e14f7a88b5ec8c021c8e3597ea991",
+    "title": "Neronia XI. Le soldat romain de Marc Antoine à Néron",
+    "link": "https://www.facphl.uliege.be/cms/c_13001737/fr/neronia-xi-le-soldat-romain-de-marc-antoine-a-neron",
+    "description": "Nouvelle publication issue du colloque Neronia XI organisé à l’ULiège en 2021, cet ouvrage collectif explore la figure du soldat romain de Marc Antoine à Néron à partir de sources historiques, épigraphiques et iconographiques",
+    "image": "https://www.fsa.uliege.be/upload/docs/image/png/2026-12/berthelet_-_261209_-_visu.png",
+    "content": "",
+    "published": "2026-12-09T18:21:38.508501+00:00"
+  },
+  {
+    "id": "uliege-cc717a609c9d3bddcd21a5acf1f36aef8fdf223ab65b4f46e5815784fe42c3c8",
+    "title": "Appels FNRS 2026 : 10 financements octroyés pour Gembloux Agro-Bio Tech (ULiege)",
+    "link": "https://www.gembloux.uliege.be/cms/c_13765537/fr/appels-fnrs-2026-10-financements-octroyes-pour-gembloux-agro-bio-tech-uliege",
+    "description": "Le Fonds National pour la Recherche Scientifique a octroyé 10 financements pour les chercheuses et chercheurs de Gembloux Agro-Bio Tech : MIS, CDR, FRIA.",
+    "image": "https://www.sciences.uliege.be/upload/docs/image/jpeg/2026-12/th-2000x0-2026-05-12_terra_recherche_gembloux-agro-bio-tech_uliege-c-gmeuli00075.jpg.jpg",
+    "content": "",
+    "published": "2026-12-09T18:21:38.257522+00:00"
+  },
+  {
     "id": "uliege-2f26dc88723b854903388c4ee370e94e05189ff3ba180734e2242b4d7ff4d4f6",
     "title": "17 postes académiques et 8 postes scientifiques sont à pourvoir à l'Université de Liège",
     "link": "https://www.uliege.be/cms/c_9247584/fr/travailler-a-l-uliege",
     "description": "L'ULiège recrute !",
-    "image": "https://www.news.uliege.be/cms/c_9435330/fr/21-01/20170427_centre_ville_philosophie_langues_et_lettres_romanes_benoit_denis_litterature_kurth_a2_005.jpg",
+    "image": "https://www.news.uliege.be/cms/c_9435330/fr/upload/docs/image/jpeg/2021-01/20170427_centre_ville_philosophie_langues_et_lettres_romanes_benoit_denis_litterature_kurth_a2_005.jpg",
     "content": "",
     "published": "2026-12-08T15:51:25.632575+00:00"
   },
@@ -1047,8 +1101,8 @@
     "id": "https://www.news.uliege.be/cms/c_9435330/fr/cms/c_12305913/fr/se-reorienter-pourquoi-comment",
     "title": "Se réorienter – Pourquoi ? Comment ?",
     "link": "https://www.news.uliege.be/cms/c_12305913/fr/se-reorienter-pourquoi-comment",
-    "description": "Réélue pour un second mandat à la tête de l’ULiège, la rectrice Anne-Sophie Nyssen aborde plusieurs projets et perspectives en cette rentrée académique.",
-    "image": "https://www.news.uliege.be/cms/c_9435330/fr/upload/docs/image/png/2026-09/web-alma-mater-lucidite-courage-creativite-photo-cover_20260708_photos_rectrice_lqj_short_selection_vhavelange00004.png",
+    "description": "Le Pôle muséal et culturel est lauréat de deux appels à subside de la Fondation Roi Baudouin : Encourage les Jeunes Talents et Fonds David-Constant.",
+    "image": "https://www.news.uliege.be/cms/c_9435330/fr/upload/docs/image/jpeg/2026-09/uliege-st-000069-a-vf.jpg",
     "content": "",
     "published": ""
   },
@@ -1056,8 +1110,8 @@
     "id": "https://www.news.uliege.be/cms/c_9435330/fr/cms/c_11679989/fr/mode-d-emploi-pour-un-bon-choix",
     "title": "Mode d'emploi pour un bon choix",
     "link": "https://www.news.uliege.be/cms/c_11679989/fr/mode-d-emploi-pour-un-bon-choix",
-    "description": "Réélue pour un second mandat à la tête de l’ULiège, la rectrice Anne-Sophie Nyssen aborde plusieurs projets et perspectives en cette rentrée académique.",
-    "image": "https://www.news.uliege.be/cms/c_9435330/fr/upload/docs/image/png/2026-09/web-alma-mater-lucidite-courage-creativite-photo-cover_20260708_photos_rectrice_lqj_short_selection_vhavelange00004.png",
+    "description": "Le Pôle muséal et culturel est lauréat de deux appels à subside de la Fondation Roi Baudouin : Encourage les Jeunes Talents et Fonds David-Constant.",
+    "image": "https://www.news.uliege.be/cms/c_9435330/fr/upload/docs/image/jpeg/2026-09/uliege-st-000069-a-vf.jpg",
     "content": "",
     "published": ""
   },
