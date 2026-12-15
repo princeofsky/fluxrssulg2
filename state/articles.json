@@ -1,5 +1,32 @@
 [
   {
+    "id": "uliege-4df7b0874160af3a5728b87e84533bcec8c42b1b86e0e62aa5bf9fbc62abe950",
+    "title": "Assurance qualité appliquée aux laboratoires et industries chimiques, pharmaceutiques et biotechnologiques",
+    "link": "https://www.facmed.uliege.be/cms/c_13003343/fr/assurance-qualite-appliquee-aux-laboratoires-et-industries-chimiques-pharmaceutiques-et-biotechnologiques",
+    "description": "Ce certificat permet d'acquérir les compétences techniques, méthodologiques et comportementales requises pour exercer les métiers des affaires réglementaires au sein des entreprises du secteur des sciences de la vie.",
+    "image": "https://www.fsa.uliege.be/upload/docs/image/jpeg/2026-12/science_biomedicales_2019_146.jpg",
+    "content": "",
+    "published": "2026-12-15T19:49:54.910202+00:00"
+  },
+  {
+    "id": "uliege-4929f11656a762ea2f5e3a13e1464b5b28777ffa9fe25ee7497db02c34217f62",
+    "title": "Pas de paradoxe du méthane dans les rivières",
+    "link": "https://www.sciences.uliege.be/cms/c_13767749/fr/pas-de-paradoxe-du-methane-dans-les-rivieres",
+    "description": "Une étude menée par des chercheurs de l'Université de Liège montre que la production oxique de méthane est négligeable dans les rivières.",
+    "image": "https://www.sciences.uliege.be/upload/docs/image/jpeg/2026-12/borges_paradoxe_methane.jpg",
+    "content": "",
+    "published": "2026-12-15T19:49:54.658590+00:00"
+  },
+  {
+    "id": "uliege-f12bc91f2a08c9b8ba7aeca3b8e1df36909c5efd7ea99c583b6c61a05d8a1330",
+    "title": "Arnaud Vanden Broeck reçoit le FEBS Excellence Award 2026",
+    "link": "https://www.sciences.uliege.be/cms/c_13767787/fr/arnaud-vanden-broeck-recoit-le-febs-excellence-award-2026",
+    "description": "Ce prix récompense ses travaux sur les machines moléculaires qui permettent aux cellules d’exprimer leurs gènes. Le prix s’accompagne d’un financement de 100.000 € sur trois ans.",
+    "image": "https://www.sciences.uliege.be/upload/docs/image/jpeg/2026-12/vanden_broeck_febs_2026.jpg",
+    "content": "",
+    "published": "2026-12-15T19:49:54.407172+00:00"
+  },
+  {
     "id": "uliege-83c93de72545e18e98a7f5435063278125f462156c2db9b9d2500023a66b258b",
     "title": "Un processus de rotation abrupte de la polarisation comme alternative à l'antiferroélectricité",
     "link": "https://www.sciences.uliege.be/cms/c_13766925/fr/un-processus-de-rotation-abrupte-de-la-polarisation-comme-alternative-a-l-antiferroelectricite",
@@ -1137,8 +1164,8 @@
     "id": "https://www.news.uliege.be/cms/c_9435330/fr/cms/c_12305913/fr/se-reorienter-pourquoi-comment",
     "title": "Se réorienter – Pourquoi ? Comment ?",
     "link": "https://www.news.uliege.be/cms/c_12305913/fr/se-reorienter-pourquoi-comment",
-    "description": "Ce 21 septembre 2026, l’ULiège a accueilli ses étudiantes et étudiants internationaux pour une soirée d’échanges et de rencontres, marquant le début de leur nouvelle vie universitaire.",
-    "image": "https://www.news.uliege.be/cms/c_9435330/fr/upload/docs/image/png/2026-09/soiree_accueil_etud._intern.png",
+    "description": "Ce mardi 22 septembre, l'ULiège a célébré sa rentrée universitaire. La Rectrice Anne-Sophie Nyssen a présidé la cérémonie, qui avait pour thème « Lucidité, courage, créativité ».",
+    "image": "https://www.news.uliege.be/cms/c_9435330/fr/upload/docs/image/jpeg/2026-09/2026-09-22_rentree_academique_uliege-c-gmeuli00167.jpg",
     "content": "",
     "published": ""
   },
@@ -1146,8 +1173,8 @@
     "id": "https://www.news.uliege.be/cms/c_9435330/fr/cms/c_11679989/fr/mode-d-emploi-pour-un-bon-choix",
     "title": "Mode d'emploi pour un bon choix",
     "link": "https://www.news.uliege.be/cms/c_11679989/fr/mode-d-emploi-pour-un-bon-choix",
-    "description": "Ce 21 septembre 2026, l’ULiège a accueilli ses étudiantes et étudiants internationaux pour une soirée d’échanges et de rencontres, marquant le début de leur nouvelle vie universitaire.",
-    "image": "https://www.news.uliege.be/cms/c_9435330/fr/upload/docs/image/png/2026-09/soiree_accueil_etud._intern.png",
+    "description": "Ce mardi 22 septembre, l'ULiège a célébré sa rentrée universitaire. La Rectrice Anne-Sophie Nyssen a présidé la cérémonie, qui avait pour thème « Lucidité, courage, créativité ».",
+    "image": "https://www.news.uliege.be/cms/c_9435330/fr/upload/docs/image/jpeg/2026-09/2026-09-22_rentree_academique_uliege-c-gmeuli00167.jpg",
     "content": "",
     "published": ""
   },
