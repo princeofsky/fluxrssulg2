@@ -1,5 +1,23 @@
 [
   {
+    "id": "uliege-eaeb552697ad28e3e337fee59ff72d25d60b06ebba12a370af71961b1edca09e",
+    "title": "Écoutez Face à FaSS",
+    "link": "https://www.fass.uliege.be/cms/c_13005631/fr/ecoutez-face-a-fass",
+    "description": "Chercheurs, chercheuses et diplômé·es de la FaSS prennent la parole pour décrypter les faits de société et partager leurs recherches et expériences. Profitez de nos 11 épisodes sur Spotify ou Youtube !",
+    "image": "https://www.fsa.uliege.be/upload/docs/image/png/2026-12/podcast_fass_generique.png",
+    "content": "",
+    "published": "2026-12-18T15:16:49.291641+00:00"
+  },
+  {
+    "id": "uliege-8b7022ec50827f514eee33683514b58ffc65365d1fab0f5786cf26b74174888f",
+    "title": "L'ULiège vous souhaite une année de rêve(s) (VIDÉO)",
+    "link": "https://www.news.uliege.be/cms/c_20783296/fr/l-uliege-vous-souhaite-une-annee-de-reve-s-video",
+    "description": "Qui n'a jamais rêvé qu'il ratait un examen ? Pour ses vœux 2027, l'ULiège met en scène les scénarios les plus absurdes que notre inconscient nous souffle la nuit, à l'approche de la session.",
+    "image": "https://www.news.uliege.be/cms/c_9435330/fr/upload/docs/image/png/2026-12/voeux_2027.png",
+    "content": "",
+    "published": "2026-12-18T15:16:49.040968+00:00"
+  },
+  {
     "id": "uliege-d89ccca5abf7951bacfcd04309b52b7053d8af175b88e8b5e73144c1686c25d5",
     "title": "Podcast « Échos Numériques » épisode 13 : chercher à l'ère de l'IA",
     "link": "https://www.digitallab.uliege.be/cms/c_13004538/fr/podcast-echos-numeriques-episode-13-chercher-a-l-ere-de-l-ia",
@@ -516,8 +534,8 @@
     "id": "https://www.news.uliege.be/cms/c_9435330/fr/cms/c_20767552/fr/qui-donnera-son-nom-aux-amphitheatres-604-304-et-204",
     "title": "Qui donnera son nom aux amphithéâtres 604, 304 et 204 ?",
     "link": "https://www.news.uliege.be/cms/c_20767552/fr/qui-donnera-son-nom-aux-amphitheatres-604-304-et-204",
-    "description": "L’ULiège vous invite à choisir les noms qui seront donnés aux amphithéâtres 604, 304 et 204 du bâtiment B4 (Amphithéâtres de l’Europe). Six noms de femmes et d’hommes (dont un duo) aux parcours remarquables sont proposés.",
-    "image": "https://www.news.uliege.be/cms/c_9435330/fr/upload/docs/image/png/2026-11/amphis_604-filtre.png",
+    "description": "Des étudiants en archi de l'ULiège récompensés pour leurs projets de fin d'études lors de la 36e édition du Prix Eurégional d'Architecture (EAP)",
+    "image": "https://www.sciences.uliege.be/upload/docs/image/png/2026-12/etudiants_archi_prixeap.png",
     "content": "",
     "published": ""
   },
